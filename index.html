@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home | Bal</title>
+  <link rel="stylesheet" href="mystyle.css" />
+</head>
+<body>
+
+  <!-- ✅ Navbar -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <h2 class="logo">MyResume</h2>
+
+      <ul class="nav-links">
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#skills">Skills</a></li>
+        <li><a href="index.html#music">Music</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ✅ Header / Hero -->
+  <header class="hero" id="home">
+    <div class="hero-inner">
+
+      <img src="pp.jpg" alt="Profile Picture" class="profile-pic" />
+
+      <marquee behavior="scroll" direction="left" scrollamount="25">
+        <h1 class="hero-title">WELCOME TO BAL'S PERSONAL WEBSITE :)</h1>
+      </marquee>
+
+      <p class="hero-subtitle">Information Management Student | A Yearner</p>
+
+      <!-- ✅ Subnav pages -->
+      <div class="subnav" aria-label="Secondary navigation">
+        <a class="subnav-link" href="biodata.html">Biodata</a>
+        <a class="subnav-link" href="education.html">Education</a>
+        <a class="subnav-link" href="experience.html">Experience</a>
+        <a class="subnav-link" href="family.html">Family</a>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- ✅ Content -->
+  <main class="container">
+
+    <!-- About -->
+    <section id="about" class="section card">
+      <h2 class="section-title">About Me</h2>
+      <p class="section-text">
+        Hello, my name is <strong>Muhammad Iqbal Hanif bin Zaidi</strong>,
+        also known as <strong>Bal</strong>. In this website, I will share
+        everything about myself — from my biodata, my favorite
+        things, my daily experience, my family and my skills.
+      </p>
+      <p class="section-text">I hope you enjoy my work! :)</p>
+
+      <!-- ✅ Slider -->
+      <div class="slider916" id="aboutSlider">
+        <div class="slider-track">
+          <div class="slider-slide"><img src="about1.jpg" alt="Slide 1"></div>
+          <div class="slider-slide"><img src="about2.jpg" alt="Slide 2"></div>
+          <div class="slider-slide"><img src="about3.jpg" alt="Slide 3"></div>
+        </div>
+
+        <button class="slider-nav prev" type="button" aria-label="Previous slide">&#10094;</button>
+        <button class="slider-nav next" type="button" aria-label="Next slide">&#10095;</button>
+
+        <div class="slider-dots" aria-label="Slide indicators">
+          <button class="dot active" type="button" aria-label="Go to slide 1"></button>
+          <button class="dot" type="button" aria-label="Go to slide 2"></button>
+          <button class="dot" type="button" aria-label="Go to slide 3"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section card">
+      <h2 class="section-title">Skills</h2>
+      <ul class="pill-list">
+        <li>HTML & CSS</li>
+        <li>Microsoft Word</li>
+        <li>Canva</li>
+        <li>Records Management</li>
+      </ul>
+    </section>
+
+    <!-- Music -->
+    <section id="music" class="section card">
+      <h2 class="section-title">Music</h2>
+
+      <div class="music-block">
+        <p><strong>Timeless – Playboi Carti & The Weeknd</strong></p>
+        <iframe
+          src="https://open.spotify.com/embed/track/0FIDCNYYjNvPVimz5icugS"
+          width="100%" height="352"
+          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+        </iframe>
+      </div>
+
+      <div class="music-block">
+        <p><strong>love. – wave to earth</strong></p>
+        <iframe
+          src="https://open.spotify.com/embed/track/5mtTAScDytxMMqZj14NmlN"
+          width="100%" height="352"
+          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+        </iframe>
+      </div>
+
+      <div class="music-block">
+        <p><strong>MY EYES – Travis Scott</strong></p>
+        <iframe
+          src="https://open.spotify.com/embed/track/4kjI1gwQZRKNDkw1nI475M"
+          width="100%" height="352"
+          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+        </iframe>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- ✅ Footer (Wave bergerak + Contact) -->
+  <footer class="footer" id="contact">
+
+    <div class="footer-wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+        <path d="M0,64 C240,128 480,0 720,64 C960,128 1200,0 1440,64 L1440,120 L0,120 Z"></path>
+      </svg>
+
+      <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+        <path d="M0,64 C240,128 480,0 720,64 C960,128 1200,0 1440,64 L1440,120 L0,120 Z"></path>
+      </svg>
+    </div>
+
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-title">Iqbal (Bal)</div>
+        <p class="footer-note">IMD318 • © 2025 • All Rights Reserved</p>
+      </div>
+
+      <div class="footer-contact">
+        <h3 class="footer-heading">Contact</h3>
+        <ul class="footer-links">
+          <li><a href="https://mail.google.com/mail/u/0/#inbox?compose=new">📧 iqbalhanifzaidi@gmail.com</a></li>
+          <li><a href="https://www.tiktok.com/@whosremmm" target="_blank" rel="noopener">🎵 TikTok: @whosremmm</a></li>
+          <li><a href="https://www.instagram.com/ibalanif/" target="_blank" rel="noopener">📸 Instagram: @ibalanif</a></li>
+        </ul>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- ✅ Slider Script -->
+  <script>
+    (function () {
+      const slider = document.getElementById("aboutSlider");
+      const track = slider.querySelector(".slider-track");
+      const slides = Array.from(slider.querySelectorAll(".slider-slide"));
+      const dots = Array.from(slider.querySelectorAll(".dot"));
+      const prevBtn = slider.querySelector(".prev");
+      const nextBtn = slider.querySelector(".next");
+
+      let index = 0;
+      const delay = 3000;
+      let timer = null;
+
+      function slideWidth() { return slider.clientWidth; }
+
+      function render() {
+        track.style.transform = `translateX(${-index * slideWidth()}px)`;
+        dots.forEach((d, i) => d.classList.toggle("active", i === index));
+      }
+
+      function goTo(i) {
+        index = (i + slides.length) % slides.length;
+        render();
+      }
+
+      function start() {
+        if (timer) clearInterval(timer);
+        timer = setInterval(() => goTo(index + 1), delay);
+      }
+
+      function restart() { start(); }
+
+      nextBtn.addEventListener("click", () => { goTo(index + 1); restart(); });
+      prevBtn.addEventListener("click", () => { goTo(index - 1); restart(); });
+      dots.forEach((dot, i) =>
+        dot.addEventListener("click", () => { goTo(i); restart(); })
+      );
+
+      window.addEventListener("resize", render);
+
+      goTo(0);
+      start();
+    })();
+  </script>
+
+</body>
+</html>
